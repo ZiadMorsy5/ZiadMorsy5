@@ -103,11 +103,11 @@
   <a href="#_">
     <img src="https://streak-stats.demolab.com?user=ZiadMorsy5&theme=transparent&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=E2E8F0" alt="GitHub Streak"/>
   </a>
-  <br/><br/>
+  <br/>
   <a href="#_">
-    <img src="https://github-readme-stats.vercel.app/api?username=ZiadMorsy5&show_icons=true&bg_color=050814&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&border_color=1E293B" alt="GitHub Stats" height="165"/>
+    <img src="https://komarev.com/ghpvc/?username=ZiadMorsy5&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile Views"/>
   </a>
-  <a href="#_">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiadMorsy5&layout=compact&bg_color=050814&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" height="165"/>
+  <a href="https://github.com/ZiadMorsy5?tab=followers" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/github/followers/ZiadMorsy5?style=for-the-badge&color=10B981&label=FOLLOWERS" alt="Followers"/>
   </a>
 </div>
