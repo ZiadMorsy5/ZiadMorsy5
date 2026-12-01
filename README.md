@@ -105,6 +105,9 @@
   </a>
   <br/><br/>
   <a href="#_">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZiadMorsy5&bg_color=050814&color=38BDF8&line=0EA5E9&point=818CF8&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution Graph" width="100%"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=ZiadMorsy5&show_icons=true&bg_color=050814&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&border_color=1E293B" alt="GitHub Stats" height="165"/>
+  </a>
+  <a href="#_">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiadMorsy5&layout=compact&bg_color=050814&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" height="165"/>
   </a>
 </div>
