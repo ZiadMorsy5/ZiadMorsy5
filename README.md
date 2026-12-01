@@ -11,7 +11,7 @@
 <br/><br/>
 
 <!-- Social & Live Demo Links -->
-<a href="https://www.linkedin.com/in/ziad-morsy-226b10206" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/ziad-morsy5" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://ziadmorsy5.github.io/AODV-Simulation/" target="_blank" rel="noopener noreferrer">
