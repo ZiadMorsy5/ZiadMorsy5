@@ -48,7 +48,19 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🐺 WolfEye — Automated Recon Suite</h3>
+      <h3>🐺 <a href="https://github.com/ZiadMorsy5/White-Wolf-OS-Beta">White-Wolf-OS-Beta</a></h3>
+      <p><b>Python Hardware Engine &amp; Glassmorphism Web Desktop OS</b></p>
+      <p>Lightweight desktop OS environment bridging a <b>Python</b> system backend with an <b>HTML/CSS/JS</b> interface via <b>Eel</b>. Includes a local File Explorer with media playback, real-time Task Manager, live RAM monitor, and hardware/battery diagnostics.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python%203-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3"/>
+        <img src="https://img.shields.io/badge/Eel%20Bridge-0EA5E9?style=flat-square" alt="Eel"/>
+        <img src="https://img.shields.io/badge/Glassmorphism%20UI-818CF8?style=flat-square" alt="UI"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ WolfEye — Automated Recon Suite</h3>
       <p><b>Python Network Reconnaissance &amp; Alerting Framework</b></p>
       <p>Automated Nmap reconnaissance and vulnerability scanning pipeline featuring encrypted user storage, real-time Telegram bot alerts with QR account linking, and automated HTML-to-PDF reporting.</p>
       <p>
@@ -57,11 +69,9 @@
         <img src="https://img.shields.io/badge/Telegram%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🅿️ Makany — Smart Parking Management System</h3>
-      <p><b>Computer Vision Spot Detection • Firebase Realtime Sync • Flutter App</b></p>
+    <td width="50%" valign="top">
+      <h3>🅿️ Makany — Smart Parking System</h3>
+      <p><b>Computer Vision Spot Detection • Firebase • Flutter App</b></p>
       <p>End-to-end smart parking platform combining Python computer vision occupancy detection with a cross-platform Flutter mobile application featuring live GPS navigation, booking timers, and a virtual wallet.</p>
       <p>
         <img src="https://img.shields.io/badge/Python%20CV-3776AB?style=flat-square&logo=opencv&logoColor=white" alt="Python CV"/>
